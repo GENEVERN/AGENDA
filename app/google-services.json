@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "239879709921",
+    "firebase_url": "https://agendacontactos-893b0-default-rtdb.firebaseio.com",
+    "project_id": "agendacontactos-893b0",
+    "storage_bucket": "agendacontactos-893b0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:239879709921:android:3026361000b05206d143a0",
+        "android_client_info": {
+          "package_name": "com.example.agendacontactos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBolnKBTtK-jqcD3Nv-uIjiLyOjCHRFw4w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
